@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MeuEcommerce.Domain\MeuEcommerce.Domain.csproj" />
+    <ProjectReference Include="..\MeuEcommerce.Infrastructure\MeuEcommerce.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

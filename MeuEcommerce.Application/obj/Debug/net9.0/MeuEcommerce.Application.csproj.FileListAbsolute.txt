@@ -1,0 +1,17 @@
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Application.deps.json
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Application.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Application.pdb
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Domain.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Infrastructure.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Domain.pdb
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\bin\Debug\net9.0\MeuEcommerce.Infrastructure.pdb
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.csproj.AssemblyReference.cache
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.AssemblyInfoInputs.cache
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.AssemblyInfo.cs
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.csproj.CoreCompileInputs.cache
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcomm.E0505270.Up2Date
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\refint\MeuEcommerce.Application.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\MeuEcommerce.Application.pdb
+C:\Dev\Projeto_ArClean\MeuEcommerce.Application\obj\Debug\net9.0\ref\MeuEcommerce.Application.dll

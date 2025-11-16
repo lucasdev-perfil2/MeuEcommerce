@@ -1,0 +1,11 @@
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\bin\Debug\net9.0\MeuEcommerce.Domain.deps.json
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\bin\Debug\net9.0\MeuEcommerce.Domain.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\bin\Debug\net9.0\MeuEcommerce.Domain.pdb
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\MeuEcommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\MeuEcommerce.Domain.AssemblyInfoInputs.cache
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\MeuEcommerce.Domain.AssemblyInfo.cs
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\MeuEcommerce.Domain.csproj.CoreCompileInputs.cache
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\MeuEcommerce.Domain.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\refint\MeuEcommerce.Domain.dll
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\MeuEcommerce.Domain.pdb
+C:\Dev\Projeto_ArClean\MeuEcommerce.Domain\obj\Debug\net9.0\ref\MeuEcommerce.Domain.dll
