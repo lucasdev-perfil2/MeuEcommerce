@@ -2787,11 +2787,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
+      "projectUniqueName": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
       "projectName": "MeuEcommerce.Application",
-      "projectPath": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
+      "projectPath": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
       "packagesPath": "C:\\Users\\prisa\\.nuget\\packages\\",
-      "outputPath": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\obj\\",
+      "outputPath": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2813,11 +2813,11 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj": {
-              "projectPath": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj"
+            "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj": {
+              "projectPath": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj"
             },
-            "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj": {
-              "projectPath": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj"
+            "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj": {
+              "projectPath": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj"
             }
           }
         }

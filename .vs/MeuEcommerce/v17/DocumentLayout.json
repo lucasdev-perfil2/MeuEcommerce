@@ -1,64 +1,64 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Dev\\Projeto_ArClean\\",
+  "WorkspaceRootPath": "C:\\Dev\\Projeto_MeuEcommerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj|c:\\dev\\projeto_arclean\\meuecommerce.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj|solutionrelative:meuecommerce.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_arclean\\meuecommerce.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|solutionrelative:meuecommerce.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|c:\\dev\\projeto_arclean\\meuecommerce.infrastructure\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.infrastructure\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|solutionrelative:meuecommerce.infrastructure\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_arclean\\meuecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|solutionrelative:meuecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_arclean\\meuecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|solutionrelative:meuecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_arclean\\meuecommerce.application\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.application\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|solutionrelative:meuecommerce.application\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_arclean\\meuecommerce.application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|solutionrelative:meuecommerce.application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|c:\\dev\\projeto_arclean\\meuecommerce.infrastructure\\repositories\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.infrastructure\\repositories\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|solutionrelative:meuecommerce.infrastructure\\repositories\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_arclean\\meuecommerce.api\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.api\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|solutionrelative:meuecommerce.api\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_arclean\\meuecommerce.application\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.application\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|solutionrelative:meuecommerce.application\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|c:\\dev\\projeto_arclean\\meuecommerce.infrastructure\\meuecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.infrastructure\\meuecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj|solutionrelative:meuecommerce.infrastructure\\meuecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj|c:\\dev\\projeto_arclean\\meuecommerce.domain\\meuecommerce.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.domain\\meuecommerce.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj|solutionrelative:meuecommerce.domain\\meuecommerce.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_arclean\\meuecommerce.application\\meuecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.application\\meuecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|MeuEcommerce.Application\\MeuEcommerce.Application.csproj|solutionrelative:meuecommerce.application\\meuecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_arclean\\meuecommerce.api\\meuecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|c:\\dev\\projeto_meuecommerce\\meuecommerce.api\\meuecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|MeuEcommerce.API\\MeuEcommerce.API.csproj|solutionrelative:meuecommerce.api\\meuecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -69,24 +69,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Produto.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Domain\\Entities\\Produto.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Domain\\Entities\\Produto.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.Domain\\Entities\\Produto.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Domain\\Entities\\Produto.cs",
               "RelativeToolTip": "MeuEcommerce.Domain\\Entities\\Produto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-16T04:21:55.245Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             },
             {
               "$type": "Document",
@@ -98,177 +102,163 @@
               "RelativeToolTip": "..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "ViewState": "AgIAANMTAAAAAAAAAAArwOQTAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-11-16T04:38:59.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:38:59.795Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "MeuEcommerce.API\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\Properties\\launchSettings.json",
               "RelativeToolTip": "MeuEcommerce.API\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAgAAAAAAAAAAADwvxoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-16T04:36:11.054Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:36:11.054Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\Program.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\Program.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.API\\Program.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\Program.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\Program.cs",
               "RelativeToolTip": "MeuEcommerce.API\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:23:48.212Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:23:48.212Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "ProdutoController.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\Controllers\\ProdutoController.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\Controllers\\ProdutoController.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.API\\Controllers\\ProdutoController.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\Controllers\\ProdutoController.cs",
               "RelativeToolTip": "MeuEcommerce.API\\Controllers\\ProdutoController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:22:12.299Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:22:12.299Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "IProdutoService.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\Services\\IProdutoService.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\Services\\IProdutoService.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.Application\\Services\\IProdutoService.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\Services\\IProdutoService.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\Services\\IProdutoService.cs",
               "RelativeToolTip": "MeuEcommerce.Application\\Services\\IProdutoService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:20:57.292Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:20:57.292Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "ProdutoService.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\Services\\ProdutoService.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\Services\\ProdutoService.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.Application\\Services\\ProdutoService.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\Services\\ProdutoService.cs",
               "RelativeToolTip": "MeuEcommerce.Application\\Services\\ProdutoService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:21:01.505Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:21:01.505Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "IProdutoRepository.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\Repositories\\IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\Repositories\\IProdutoRepository.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.Infrastructure\\Repositories\\IProdutoRepository.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\Repositories\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\Repositories\\IProdutoRepository.cs",
               "RelativeToolTip": "MeuEcommerce.Infrastructure\\Repositories\\IProdutoRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:21:24.645Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:21:24.645Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ProdutoRepository.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\Repositories\\ProdutoRepository.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.Infrastructure\\Repositories\\ProdutoRepository.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\Repositories\\ProdutoRepository.cs",
               "RelativeToolTip": "MeuEcommerce.Infrastructure\\Repositories\\ProdutoRepository.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAUwCoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:21:46.56Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:21:46.56Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\appsettings.json",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\appsettings.json",
               "RelativeDocumentMoniker": "MeuEcommerce.API\\appsettings.json",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\appsettings.json",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\appsettings.json",
               "RelativeToolTip": "MeuEcommerce.API\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-16T04:22:20.724Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:22:20.724Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "ProdutoDto.cs",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\DTOs\\ProdutoDto.cs",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\DTOs\\ProdutoDto.cs",
               "RelativeDocumentMoniker": "MeuEcommerce.Application\\DTOs\\ProdutoDto.cs",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\DTOs\\ProdutoDto.cs",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\DTOs\\ProdutoDto.cs",
               "RelativeToolTip": "MeuEcommerce.Application\\DTOs\\ProdutoDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T04:20:53.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:20:53.455Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "MeuEcommerce.Infrastructure",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj",
+              "Title": "MeuEcommerce.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj",
               "RelativeDocumentMoniker": "MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj",
               "RelativeToolTip": "MeuEcommerce.Infrastructure\\MeuEcommerce.Infrastructure.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-16T04:23:25.893Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:23:25.893Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "MeuEcommerce.Domain",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj",
+              "Title": "MeuEcommerce.Domain.csproj",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj",
               "RelativeDocumentMoniker": "MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj",
               "RelativeToolTip": "MeuEcommerce.Domain\\MeuEcommerce.Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-16T04:23:22.281Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:23:22.281Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "MeuEcommerce.Application",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
+              "Title": "MeuEcommerce.Application.csproj",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
               "RelativeDocumentMoniker": "MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
               "RelativeToolTip": "MeuEcommerce.Application\\MeuEcommerce.Application.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-16T04:23:16.564Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:23:16.564Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "MeuEcommerce.API",
-              "DocumentMoniker": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\MeuEcommerce.API.csproj",
+              "Title": "MeuEcommerce.API.csproj",
+              "DocumentMoniker": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\MeuEcommerce.API.csproj",
               "RelativeDocumentMoniker": "MeuEcommerce.API\\MeuEcommerce.API.csproj",
-              "ToolTip": "C:\\Dev\\Projeto_ArClean\\MeuEcommerce.API\\MeuEcommerce.API.csproj",
+              "ToolTip": "C:\\Dev\\Projeto_MeuEcommerce\\MeuEcommerce.API\\MeuEcommerce.API.csproj",
               "RelativeToolTip": "MeuEcommerce.API\\MeuEcommerce.API.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-16T04:23:04.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T04:23:04.262Z"
             }
           ]
         }
