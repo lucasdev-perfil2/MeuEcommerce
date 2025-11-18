@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MeuEcommerce.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d6cdeaf369d958c12609d71089cd988e80caedb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+049a70aec8cf43cb9b93703129a4b076172c0bd8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MeuEcommerce.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MeuEcommerce.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
